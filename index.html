@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - TKJ Student</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffdfea 0%, #ffcce6 50%, #ffb6e1 100%);
+            min-height: 100vh;
+        }
+        
+        .tkj-icon {
+            color: #ff66b3;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(255, 102, 179, 0.2);
+        }
+        
+        .section-divider {
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #ff66b3, transparent);
+            margin: 2rem 0;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <!-- Navbar -->
+    <nav class="bg-white bg-opacity-70 backdrop-blur-md shadow-md fixed w-full z-10">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <i class="fas fa-laptop-code tkj-icon text-2xl mr-2"></i>
+                    <span class="font-semibold text-xl text-pink-600">TKJ Portfolio</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-pink-600 hover:bg-pink-100 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="#about" class="text-gray-700 hover:bg-pink-100 px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="#education" class="text-gray-700 hover:bg-pink-100 px-3 py-2 rounded-md text-sm font-medium">Education</a>
+                        <a href="#experience" class="text-gray-700 hover:bg-pink-100 px-3 py-2 rounded-md text-sm font-medium">Experience</a>
+                        <a href="#projects" class="text-gray-700 hover:bg-pink-100 px-3 py-2 rounded-md text-sm font-medium">Projects</a>
+                        <a href="#contact" class="text-gray-700 hover:bg-pink-100 px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button class="mobile-menu-button p-2 rounded-md text-pink-600 hover:text-pink-800 focus:outline-none">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div class="mobile-menu hidden md:hidden bg-white bg-opacity-90">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="text-pink-600 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="#about" class="text-gray-700 block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="#education" class="text-gray-700 block px-3 py-2 rounded-md text-base font-medium">Education</a>
+                <a href="#experience" class="text-gray-700 block px-3 py-2 rounded-md text-base font-medium">Experience</a>
+                <a href="#projects" class="text-gray-700 block px-3 py-2 rounded-md text-base font-medium">Projects</a>
+                <a href="#contact" class="text-gray-700 block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold text-pink-700 mb-4">Hi, I'm <u>Ceycillia Putri Yuliana Efendi</u> <span class="text-pink-900"></span></h1>
+                <p class="text-lg text-gray-700 mb-6">Passionate about networking, computer systems, and creating digital solutions.</p>
+                <div class="flex space-x-4">
+                    <a href="#contact" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-2 rounded-lg shadow-md transition duration-300">Contact Me</a>
+                    <a href="#projects" class="border-2 border-pink-600 text-pink-600 hover:bg-pink-100 px-6 py-2 rounded-lg transition duration-300">My Projects</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto bg-white bg-opacity-70 rounded-xl shadow-md my-8">
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold text-pink-700 mb-2">About Me</h2>
+            <div class="section-divider mx-auto w-1/3"></div>
+        </div>
+        <div class="flex flex-col md:flex-row items-center">
+            <div class="md:w-1/3 mb-6 md:mb-0 flex justify-center">
+                <div class="w-80 h-80 bg-pink-100 rounded-full overflow-hidden border-4 border-white shadow-lg">
+                   <img src="fotosesil.jpg" class="w-full h-full object-cover">
+                    <div class="w-full h-full bg-gradient-to-br from-pink-200 to-pink-300 flex items-center justify-center">
+                        <i class="fas fa-user text-white text-6xl"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="md:w-2/3 md:pl-12">
+                <p class="text-gray-700 mb-4">
+                    Hello! I'm <b>Ceycillia Putri Yuliana Efendi</b> as a passionate TKJ (Teknik Komputer dan Jaringan) student with a strong interest in computer networking, system administration, and web development. I love solving technical problems and creating efficient solutions.
+                </p>
+                <p class="text-gray-700 mb-6">
+                    My journey in technology started when I was in vocational high school, where I discovered my passion for computers and networking. Since then, I've been continuously learning and expanding my skills in various areas of information technology.
+                </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto my-8">
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold text-pink-700 mb-2">My Education</h2>
+            <div class="section-divider mx-auto w-1/3"></div>
+        </div>
+        <div class="space-y-8">
+            <div class="bg-white bg-opacity-80 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                <div class="flex items-start">
+                    <div class="bg-pink-100 p-3 rounded-full mr-4">
+                        <i class="fas fa-graduation-cap tkj-icon text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-pink-700">Microtic</h3>
+                        <p class="text-gray-600">SMK Plus Pelita Nusantara</p>
+                        <p class="text-gray-500 text-sm">2025</p>
+                        <p class="text-gray-700 mt-2">
+                          During my studies in mikrotik, i have gained a solid understanding of the subject, starting, from basic mikrotik concepts, WLAN, VLN, HOTS. </p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white bg-opacity-80 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                <div class="flex items-start">
+                    <div class="bg-pink-100 p-3 rounded-full mr-4">
+                        <i class="fas fa-certificate tkj-icon text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-pink-700">Fiber Optic</h3>
+                        <p class="text-gray-600">SMK Plus Pelita Nusantar</p>
+                        <p class="text-gray-500 text-sm">2025</p>
+                        <p class="text-gray-700 mt-2">
+                            In fiber optic, i am familiar with various types of fiber optic cables and thair associated tools. I have also learned how to perform fiber optic cable splicing.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white bg-opacity-80 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                <div class="flex items-start">
+                    <div class="bg-pink-100 p-3 rounded-full mr-4">
+                        <i class="fas fa-book tkj-icon text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-pink-700">Electro</h3>
+                        <p class="text-gray-600">SMK Plus Pelita Nusantara</p>
+                        <p class="text-gray-500 text-sm">2025</p>
+                        <p class="text-gray-700 mt-2">
+                            In the field of electrical engineering, i learned to understand how to create electronics projects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto bg-white bg-opacity-70 rounded-xl shadow-md my-8">
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold text-pink-700 mb-2">My Experience</h2>
+            <div class="section-divider mx-auto w-1/3"></div>
+        </div>
+        <div class="space-y-8">
+            <div class="bg-white bg-opacity-80 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                <div class="flex items-start">
+                    <div class="bg-pink-100 p-3 rounded-full mr-4">
+                        <i class="fas fa-briefcase tkj-icon text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-pink-700">Administrastration Rt/Rw Net at school</h3>
+                        <p class="text-gray-600">SMK Plus Pelita Nusantara</p>
+                        <p class="text-gray-500 text-sm">2025</p>
+                        <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                            <li> I have gained considerable experience in RT RW NET administrastion at school. including serving client, providing vouvhers for clients</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white bg-opacity-80 p-6 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                <div class="flex items-start">
+                    <div class="bg-pink-100 p-3 rounded-full mr-4">
+                        <i class="fas fa-laptop tkj-icon text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-pink-700">Create a project</h3>
+                        <p class="text-gray-600">SMK Plus Pelita Nusantara</p>
+                        <p class="text-gray-500 text-sm">2025</p>
+                        <ul class="list-disc list-inside text-gray-700 mt-2 space-y-1">
+                            <li>I once formed a groud with my friends to make a project that would be exhibited at very this week at school.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+   <!-- Projects Section -->
+<section id="projects" class="py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto my-8">
+  <div class="text-center mb-8">
+    <h2 class="text-3xl font-bold text-pink-700 mb-2">My Projects</h2>
+    <div class="section-divider mx-auto w-1/3"></div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg: gap-4">
+    
+    <!-- Project 1 -->
+    <div class="project-card bg-white bg-opacity-80 rounded-xl shadow-md overflow-hidden transition duration-300">
+      <div class="h-80 flex items-center justify-center bg-gradient-to-r from-pink-200 to-pink-300">
+        <img src="project 1.jpg" 
+             alt="School Network Redesign" 
+             class="object-cover h-full w-full">
+      </div>
+      <div class="p-6 text-center">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">Smart City</h3>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card bg-white bg-opacity-80 rounded-xl shadow-md overflow-hidden transition duration-300">
+      <div class="h-80 flex items-center justify-center bg-gradient-to-r from-pink-200 to-pink-300">
+        <img src="project 2.jpg" 
+             alt="Computer Lab Inventory System" 
+             class="object-cover h-full w-full">
+      </div>
+      <div class="p-6 text-center">
+        <h3 class="text-xl font-semibold text-pink-700 mb-2">Top Up E-Money</h3>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-12 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto bg-white bg-opacity-70 rounded-xl shadow-md my-8">
+        <div class="text-center mb-8">
+            <h2 class="text-3xl font-bold text-pink-700 mb-2">Get In Touch</h2>
+            <div class="section-divider mx-auto w-1/3"></div>
+            <p class="text-gray-700 mt-4 max-w-2xl mx-auto">Have a project in mind or want to discuss potential opportunities? Feel free to reach out!</p>
+        </div>
+        <div class="flex flex-col md:flex-row gap-8">
+            <div class="md:w-1/2">
+                <form class="space-y-4">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Your Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-pink-500 focus:ring-pink-500 bg-white bg-opacity-70 p-2">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-pink-500 focus:ring-pink-500 bg-white bg-opacity-70 p-2">
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700">Subject</label>
+                        <input type="text" id="subject" name="subject" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-pink-500 focus:ring-pink-500 bg-white bg-opacity-70 p-2">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-pink-500 focus:ring-pink-500 bg-white bg-opacity-70 p-2"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="bg-pink-600 hover:bg-pink-700 text-white px-6 py-2 rounded-lg shadow-md transition duration-300 w-full">Send Message</button>
+                    </div>
+                </form>
+            </div>
+            <div class="md:w-1/2">
+                <div class="bg-pink-50 bg-opacity-50 p-6 rounded-xl h-full">
+                    <h3 class="text-xl font-semibold text-pink-700 mb-4">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-envelope tkj-icon"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Email</h4>
+                                <p class="text-gray-600">ceycilliaputriyuliana@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-phone tkj-icon"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Phone</h4>
+                                <p class="text-gray-600">+62 812-8825-0254</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-pink-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-map-marker-alt tkj-icon"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Location</h4>
+                                <p class="text-gray-600">Bogor, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white bg-opacity-80 py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center mb-4 md:mb-0">
+                    <i class="fas fa-laptop-code tkj-icon text-2xl mr-2"></i>
+                    <span class="font-semibold text-xl text-pink-600">TKJ Portfolio</span>
+                </div>
+                <div class="text-gray-600 text-sm">
+                    &copy; 2023 TKJ Student Portfolio. All rights reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.querySelector('.mobile-menu-button');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+        
+        // Form submission (just for demo, doesn't actually send)
+        const contactForm = document.querySelector('form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your message! This is a demo form and no data will be sent.');
+                contactForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
